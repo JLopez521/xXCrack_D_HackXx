@@ -3,9 +3,12 @@ body {
 }
 header {
     text-align: center;
-    background-image: url("Website/intrusion-detection.jpg");
+    background-image: url("intrusion-detection.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     padding: 80px 20px;
+}
+header h1 {
+    color: white;
 }
