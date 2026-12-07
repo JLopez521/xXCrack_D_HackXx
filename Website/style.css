@@ -1,5 +1,5 @@
 body {
-    background-color: rgb(255, 0, 255);
+    background-color: rgb(255, 255, 255);
     margin: 0;
 }
 header {
@@ -15,4 +15,13 @@ header {
 }
 header h1 {
     color: white;
+}
+.about {
+    background-color: gray;
+    color: black;
+    text-align: left;
+    width: 40%;
+    margin-left: 20px;
+    margin-right: auto;
+    padding: 16px;
 }
