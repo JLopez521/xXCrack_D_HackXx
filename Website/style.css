@@ -46,3 +46,27 @@ h2 {
     margin-right: 20px;
     padding: 16px;
 }
+.columns {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.columns section {
+    width: 45%;
+}
+
+.columns h1,
+.columns h2 {
+    margin: 16px 0 8px;
+    padding-left: 16px;
+    width: auto;
+}
+
+.columns .about,
+.columns .about-right {
+    width: auto;
+    margin-left: 0;
+    margin-right: 0;
+}
