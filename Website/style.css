@@ -2,6 +2,9 @@ body {
     background-color: rgb(255, 255, 255);
     margin: 0;
 }
+body > h1 {
+    margin-left: 20px;
+}
 header {
     text-align: center;
     background-image: url("../36007.gif");
@@ -17,7 +20,7 @@ header h1 {
     color: white;
 }
 .about {
-    background-color: gray;
+    background-color: rgba(128, 128, 128, 0.5);
     color: black;
     text-align: left;
     width: 40%;
