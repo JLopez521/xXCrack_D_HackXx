@@ -3,7 +3,7 @@ body {
     margin: 0;
 }
 body > h1 {
-    margin-left: 20px;
+    margin-left: 36px;
 }
 header {
     text-align: center;
@@ -20,7 +20,7 @@ header h1 {
     color: white;
 }
 .about {
-    background-color: rgba(128, 128, 128, 0.5);
+    background-color: rgba(128, 128, 128, 0.25);
     color: black;
     text-align: left;
     width: 40%;
